@@ -1,0 +1,1 @@
+This app has been halfway implemented, but I haven't started adding any of the content for the documentation yet, so it's sitting without any testing having been accomplished at this point.  Development, and thus technical documentation, will resume on this app when I've had the gumption to write up some decent information for it.
